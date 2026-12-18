@@ -27,3 +27,5 @@ const caps: DossierCaps = {
 
 writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
 console.log('Ember Duel dossier written to', join(out, 'dossier.json'));
+
+// Ember Duel — hand-in entrypoint (final polish pass).

@@ -29,3 +29,5 @@ Run the hand-in locally: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
 
 Entered in [Make the best card game](https://make.fun/bounty/best-card-game-20261218-0000)
 on make.fun. MIT licensed.
+
+<!-- Ember Duel: a tiny card duel with synthesized WebAudio. -->
